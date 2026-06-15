@@ -1,16 +1,27 @@
-## Hi there 👋
+# Olá, eu sou o Marcos! 👋
 
-<!--
-**furtadomarcos/furtadomarcos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou desenvolvedor Full Stack, interessado em criar aplicações modernas,
+intuitivas e eficientes.
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- JavaScript e TypeScript
+- React
+- Node.js
+- HTML e CSS
+- Git e GitHub
+
+## 📚 Atualmente estudando
+
+- Desenvolvimento Full Stack
+- APIs REST
+- Boas práticas e arquitetura de software
+
+## 📫 Contato
+
+- LinkedIn: [Meu LinkedIn]((https://www.linkedin.com/in/marcos-vin%C3%ADcius-furtado/))
+- E-mail: marcos01corporativo@gmail.com
+
+## 💻 Projetos em destaque
+
+Confira abaixo os repositórios fixados no meu perfil.
